@@ -1,4 +1,6 @@
-import { async, ComponentFixture, TestBed } from '@angular/core/testing';
+import { AppModule } from '../app.module';
+import { HttpClientTestingModule } from '@angular/common/http/testing';
+import { waitForAsync, ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { OnlineBankingComponent } from './online-banking.component';
 
@@ -6,9 +8,9 @@ describe('OnlineBankingComponent', () => {
   let component: OnlineBankingComponent;
   let fixture: ComponentFixture<OnlineBankingComponent>;
 
-  beforeEach(async(() => {
+  beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ OnlineBankingComponent ]
+      imports: [AppModule, HttpClientTestingModule]
     })
     .compileComponents();
   }));

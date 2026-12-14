@@ -2,6 +2,7 @@ import {Component, OnInit} from '@angular/core';
 import {UsersService} from "../users.service";
 
 @Component({
+  standalone: false,
   selector: 'app-lectures',
   templateUrl: './lectures.component.html',
   styleUrls: ['./lectures.component.less']

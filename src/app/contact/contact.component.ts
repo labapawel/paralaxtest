@@ -16,14 +16,15 @@ class DI {
 }
 
 @Component({
+  standalone: false,
   selector: 'app-contact',
   templateUrl: './contact.component.html',
   styleUrls: ['./contact.component.less']
 })
 export class ContactComponent implements OnInit {
 
-  constructor(private pogoda : PogodaService) { }
-  designs: DI[];
+  constructor(public pogoda : PogodaService) { }
+  designs: DI[] = [];
   ngOnInit() {
     this.designs.push(new DI(1, 'aaa', 'http'));
   }

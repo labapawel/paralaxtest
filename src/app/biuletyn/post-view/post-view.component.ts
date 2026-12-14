@@ -4,6 +4,7 @@ import {HttpClient} from "@angular/common/http";
 import {Comment} from "../model/comment";
 
 @Component({
+  standalone: false,
   selector: 'app-post-view',
   templateUrl: './post-view.component.html',
   styleUrls: ['./post-view.component.less']

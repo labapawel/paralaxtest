@@ -1,4 +1,7 @@
 # web-start-2019
+
+Current Angular 20 setup and security migration: see [MIGRATION.md](MIGRATION.md).
+The installation instructions below describe the historical Angular 8 version.
 Template projektu do developmentu witryn w oparciu o angular 8 i less
 
 

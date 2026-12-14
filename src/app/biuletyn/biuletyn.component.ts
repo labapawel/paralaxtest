@@ -3,6 +3,7 @@ import {HttpClient} from "@angular/common/http";
 import {Post} from "./model/post";
 
 @Component({
+  standalone: false,
   selector: 'app-biuletyn',
   templateUrl: './biuletyn.component.html',
   styleUrls: ['./biuletyn.component.less']

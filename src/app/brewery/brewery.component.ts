@@ -3,6 +3,7 @@ import {BrewService} from "../brew.service";
 import {IngredientService} from "../ingredient.service";
 
 @Component({
+  standalone: false,
   selector: 'app-brewrery',
   templateUrl: './brewery.component.html',
   styleUrls: ['./brewery.component.less']

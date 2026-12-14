@@ -6,7 +6,7 @@ describe('AaService', () => {
   beforeEach(() => TestBed.configureTestingModule({}));
 
   it('should be created', () => {
-    const service: AaService = TestBed.get(AaService);
+    const service: AaService = TestBed.inject(AaService);
     expect(service).toBeTruthy();
   });
 });
